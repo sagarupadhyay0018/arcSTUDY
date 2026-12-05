@@ -15,3 +15,4 @@
 .signal-rule span,.ritual-signal span{background:linear-gradient(90deg,transparent,rgba(174,182,174,.4),transparent)}
 .toast-error{background:#1C1F1C;border-color:#4A514A;color:#E0E6DF}.form-error{background:rgba(174,182,174,.08);border-left-color:var(--red);color:#D3D9D3}.player-error{color:#D3D9D3}
 .avatar-1{background:#3C403D;color:#D3D8D2}.avatar-3{background:#474D47;color:#D4D9D2}
+.study-bottom{grid-template-columns:minmax(0,1fr) auto}.local-session-note{display:flex;align-items:center;gap:10px;color:#77766f;font:8px var(--mono);letter-spacing:.1em;line-height:1.7}.session-orbit{width:29px;height:29px;display:grid;place-items:center;border:1px solid var(--accent-dark);color:#AEB6AE;font-size:11px}

@@ -4,17 +4,12 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "concurrently -k \"npm:dev:server\" \"npm:dev:client\"",
-    "dev:client": "vite --host 0.0.0.0",
-    "dev:server": "node --watch backend/server.js",
+    "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "start": "node backend/server.js"
+    "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
-    "@upstash/redis": "latest",
-    "concurrently": "latest",
-    "express": "latest",
     "gsap": "latest",
     "locomotive-scroll": "^5.1.2",
     "lucide-react": "latest",
