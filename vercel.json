@@ -1,0 +1,10 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/room/:id", "destination": "/index.html" },
+    { "source": "/create", "destination": "/index.html" },
+    { "source": "/join", "destination": "/index.html" }
+  ]
+}

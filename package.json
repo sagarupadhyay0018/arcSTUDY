@@ -1,0 +1,29 @@
+{
+  "name": "arc-study",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:client": "vite --host 0.0.0.0",
+    "dev:server": "node --watch backend/server.js",
+    "build": "vite build",
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "@upstash/redis": "latest",
+    "concurrently": "latest",
+    "express": "latest",
+    "gsap": "latest",
+    "locomotive-scroll": "^5.1.2",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "vite": "latest"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
+  }
+}
